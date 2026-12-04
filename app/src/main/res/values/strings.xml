@@ -1,0 +1,62 @@
+<resources>
+    <string name="app_name">اقرألي</string>
+    <string name="app_tagline">قارئ الكتب والعرائض والملفات الصوتية</string>
+    <string name="accessibility_service_label">اقرألي — قارئ الشاشة العائم</string>
+    <string name="accessibility_service_description">يسمح لتطبيق اقرألي بقراءة النصوص الظاهرة على الشاشة ككل بصوت واضح عند الضغط على الزر العائم.</string>
+
+    <!-- Navigation -->
+    <string name="nav_library">المكتبة</string>
+    <string name="nav_floating">الزر العائم</string>
+    <string name="nav_settings">اللغة والصوت</string>
+
+    <!-- Library & Actions -->
+    <string name="import_document">رفع ملف</string>
+    <string name="paste_text_title">إدخال نص أو عريضة</string>
+    <string name="search_documents_hint">ابحث في الكتب والعرائض...</string>
+    <string name="filter_all">الكل</string>
+    <string name="filter_books">كتب</string>
+    <string name="filter_petitions">عرائض</string>
+    <string name="filter_documents">مستندات</string>
+    <string name="filter_favorites">المفضلة</string>
+    <string name="empty_library_title">مكتبتك جاهزة للقراءة الصوتية</string>
+    <string name="empty_library_subtitle">ارفع ملفات PDF أو Word (.docx) أو النصوص لحفظها داخل التطبيق والاستماع إليها بعدة لغات.</string>
+
+    <!-- Reader -->
+    <string name="mode_text">وضع النص</string>
+    <string name="mode_pdf_pages">صفحات PDF</string>
+    <string name="play_reading">تشغيل القراءة</string>
+    <string name="pause_reading">إيقاف مؤقت</string>
+    <string name="stop_reading">إيقاف</string>
+    <string name="previous_paragraph">الفقرة السابقة</string>
+    <string name="next_paragraph">الفقرة التالية</string>
+    <string name="add_bookmark">إضافة علامة مرجعية</string>
+    <string name="bookmarks_title">العلامات المرجعية</string>
+
+    <!-- Floating Reader -->
+    <string name="floating_title">الزر العائم لقراءة الشاشة</string>
+    <string name="floating_subtitle">اقرأ أي شاشة أو تطبيق آخر بالكامل بلمسة واحدة</string>
+    <string name="overlay_permission_title">1. إذن الظهور فوق التطبيقات</string>
+    <string name="overlay_permission_desc">مطلوب لعرض الزر العائم فوق شاشة الهاتف والتطبيقات الأخرى.</string>
+    <string name="accessibility_permission_title">2. خدمة قراءة الشاشة (إمكانية الوصول)</string>
+    <string name="accessibility_permission_desc">تتيح للزر العائم استخراج وقراءة محتوى الشاشة الحالية ككل.</string>
+    <string name="status_enabled">مفعّل</string>
+    <string name="status_disabled">غير مفعّل</string>
+    <string name="grant_permission">تفعيل الآن</string>
+    <string name="start_floating_button">تشغيل الزر العائم</string>
+    <string name="stop_floating_button">إيقاف الزر العائم</string>
+    <string name="read_current_screen">اقرأ الشاشة</string>
+
+    <!-- Languages & Voice -->
+    <string name="language_settings_title">اللغة والصوت</string>
+    <string name="reading_language_label">لغة القراءة الافتراضية</string>
+    <string name="speech_rate_label">سرعة القراءة</string>
+    <string name="speech_pitch_label">نبرة الصوت</string>
+    <string name="auto_detect_language">التعرف التلقائي على لغة النص</string>
+    <string name="open_tts_settings">إعدادات أصوات النظام</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_playback">قارئ اقرألي الصوتي</string>
+    <string name="notif_channel_floating">الزر العائم لقراءة الشاشة</string>
+    <string name="notif_reading_now">جاري القراءة الصوتية</string>
+    <string name="notif_floating_active">الزر العائم نشط لقراءة الشاشة</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "اقرألي",
+  "description": "تطبيق اقرألي لقراءة الكتب والعرائض ومستندات وورد وبي دي إف صوتياً بلغات متعددة مع زر عائم لقراءة الشاشة",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
