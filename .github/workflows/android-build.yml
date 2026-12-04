@@ -24,29 +24,30 @@ jobs:
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
 
-      - name: Prepare debug keystore and gradlew
+      - name: Prepare signing keystores and gradlew
         run: |
-          if [ -f debug.keystore.base64 ] && [ ! -f debug.keystore ]; then
-            base64 -d debug.keystore.base64 > debug.keystore
-          elif [ ! -f debug.keystore ]; then
+          if [ ! -f my-upload-key.jks ]; then
             keytool -genkeypair -v \
-              -keystore debug.keystore \
-              -storepass android \
-              -alias androiddebugkey \
-              -keypass android \
+              -keystore my-upload-key.jks \
+              -storepass EqraliRelease2026 \
+              -alias upload \
+              -keypass EqraliRelease2026 \
               -keyalg RSA \
               -keysize 2048 \
               -validity 10000 \
-              -dname "CN=Android Debug,O=Android,C=US"
+              -dname "CN=Eqrali Reader,OU=Mobile,O=Eqrali,C=EG"
           fi
           chmod +x gradlew
 
-      - name: Build Debug APK
-        run: ./gradlew assembleDebug --no-daemon
+      - name: Build Release APK
+        env:
+          STORE_PASSWORD: EqraliRelease2026
+          KEY_PASSWORD: EqraliRelease2026
+        run: ./gradlew assembleRelease --no-daemon
 
-      - name: Upload Debug APK Artifact
+      - name: Upload Release APK Artifact
         uses: actions/upload-artifact@v4
         with:
-          name: Eqrali-debug-apk
-          path: app/build/outputs/apk/debug/app-debug.apk
+          name: Eqrali-release-apk
+          path: app/build/outputs/apk/release/app-release.apk
           if-no-files-found: error
