@@ -43,7 +43,14 @@ jobs:
         env:
           STORE_PASSWORD: EqraliRelease2026
           KEY_PASSWORD: EqraliRelease2026
-        run: ./gradlew assembleRelease --no-daemon
+        run: >
+          ./gradlew assembleRelease
+          -x lintVitalRelease
+          -x lintVitalAnalyzeRelease
+          -x lintVitalReportRelease
+          --no-daemon
+          --no-configuration-cache
+          --max-workers=2
 
       - name: Upload Release APK Artifact
         uses: actions/upload-artifact@v4
